@@ -1,0 +1,16 @@
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Made when you run things. The bookings start again from shop/start.json.
+shop/bookings.json
+traces/runs/
+audit.jsonl
+work/

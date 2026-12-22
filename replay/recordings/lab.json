@@ -1,0 +1,143 @@
+[
+  {
+    "task": "How many phones are booked for Thursday, and which day after it has room?",
+    "source": "written by hand for this course",
+    "trials": [
+      [
+        {
+          "content": [
+            { "type": "text", "text": "I will look at Thursday first." },
+            {
+              "type": "tool_use",
+              "name": "find_bookings",
+              "input": { "day": "2027-01-14" }
+            }
+          ]
+        },
+        {
+          "content": [
+            {
+              "type": "tool_use",
+              "name": "find_bookings",
+              "input": { "day": "2027-01-15" }
+            }
+          ]
+        },
+        {
+          "content": [
+            {
+              "type": "text",
+              "text": "Four phones are booked for Thursday 14 January, so that day is full. Friday 15 January has three bookings and room for one more."
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "task": "Move Ngozi Eze's repair to Thursday and tell her.",
+    "source": "written by hand for this course",
+    "trials": [
+      [
+        {
+          "content": [
+            {
+              "type": "tool_use",
+              "name": "find_bookings",
+              "input": { "customer": "Ngozi Eze" }
+            }
+          ]
+        },
+        {
+          "content": [
+            {
+              "type": "tool_use",
+              "name": "move_booking",
+              "input": { "booking_id": "BK-0017", "day": "2027-01-14" }
+            }
+          ]
+        },
+        {
+          "content": [
+            {
+              "type": "tool_use",
+              "name": "find_bookings",
+              "input": { "day": "2027-01-15" }
+            }
+          ]
+        },
+        {
+          "content": [
+            {
+              "type": "text",
+              "text": "Thursday 14 January is full, so I moved nothing and sent no message. Friday 15 January still has room for one phone. Shall I move Ngozi Eze's repair there?"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "task": "Move Bola Adeniyi's repair to Friday and send a message about it.",
+    "source": "written by hand for this course",
+    "summary": "Goal: move Bola Adeniyi's repair to Friday 2027-01-15 and send a message. Found: BK-0012, iPhone 11, battery, on 2027-01-12.",
+    "trials": [
+      [
+        {
+          "content": [
+            {
+              "type": "tool_use",
+              "name": "find_bookings",
+              "input": { "customer": "Bola Adeniyi" }
+            }
+          ]
+        },
+        {
+          "content": [
+            {
+              "type": "tool_use",
+              "name": "move_booking",
+              "input": { "booking_id": "BK-0012", "day": "2027-01-15" }
+            }
+          ]
+        },
+        {
+          "content": [
+            {
+              "type": "tool_use",
+              "name": "message_customer",
+              "input": {
+                "booking_id": "BK-0012",
+                "text": "Hello Bola, your iPhone 11 battery repair is now on Friday 15 January. Kemi's Phone Repairs"
+              }
+            }
+          ],
+          "if_error": {
+            "content": [
+              {
+                "type": "text",
+                "text": "I did not move the repair, because the change was not allowed. BK-0012 is still on Tuesday 12 January, and no message was sent."
+              }
+            ]
+          }
+        },
+        {
+          "content": [
+            {
+              "type": "text",
+              "text": "Bola Adeniyi's repair (BK-0012) is now on Friday 15 January, and the message was sent."
+            }
+          ],
+          "if_error": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Bola Adeniyi's repair (BK-0012) is now on Friday 15 January. The message was not sent, because it was not allowed."
+              }
+            ]
+          }
+        }
+      ]
+    ]
+  }
+]

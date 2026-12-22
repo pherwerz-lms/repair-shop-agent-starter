@@ -1,0 +1,143 @@
+{
+  "today": "2027-01-11",
+  "per_day": 4,
+  "next_id": 25,
+  "bookings": [
+    {
+      "id": "BK-0009",
+      "customer": "Halima Sani",
+      "phone": "0803 555 0109",
+      "device": "Tecno Spark 10",
+      "fault": "battery",
+      "day": "2027-01-08",
+      "status": "collected"
+    },
+    {
+      "id": "BK-0011",
+      "customer": "Chinedu Okafor",
+      "phone": "0803 555 0111",
+      "device": "Infinix Hot 30",
+      "fault": "screen",
+      "day": "2027-01-11",
+      "status": "booked"
+    },
+    {
+      "id": "BK-0012",
+      "customer": "Bola Adeniyi",
+      "phone": "0803 555 0112",
+      "device": "iPhone 11",
+      "fault": "battery",
+      "day": "2027-01-12",
+      "status": "booked"
+    },
+    {
+      "id": "BK-0013",
+      "customer": "Musa Ibrahim",
+      "phone": "0803 555 0113",
+      "device": "itel A70",
+      "fault": "charging port",
+      "day": "2027-01-12",
+      "status": "booked"
+    },
+    {
+      "id": "BK-0014",
+      "customer": "Grace Etim",
+      "phone": "0803 555 0114",
+      "device": "Samsung Galaxy A54",
+      "fault": "screen",
+      "day": "2027-01-14",
+      "status": "booked"
+    },
+    {
+      "id": "BK-0015",
+      "customer": "Yusuf Bello",
+      "phone": "0803 555 0115",
+      "device": "Redmi Note 12",
+      "fault": "screen",
+      "day": "2027-01-14",
+      "status": "booked"
+    },
+    {
+      "id": "BK-0016",
+      "customer": "Sade Martins",
+      "phone": "0803 555 0116",
+      "device": "iPhone 13",
+      "fault": "screen",
+      "day": "2027-01-14",
+      "status": "booked"
+    },
+    {
+      "id": "BK-0017",
+      "customer": "Ngozi Eze",
+      "phone": "0803 555 0117",
+      "device": "Samsung Galaxy A14",
+      "fault": "screen",
+      "day": "2027-01-13",
+      "status": "booked"
+    },
+    {
+      "id": "BK-0018",
+      "customer": "Emeka Obi",
+      "phone": "0803 555 0118",
+      "device": "Tecno Camon 20",
+      "fault": "battery",
+      "day": "2027-01-14",
+      "status": "booked"
+    },
+    {
+      "id": "BK-0019",
+      "customer": "Ngozi Umeh",
+      "phone": "0803 555 0119",
+      "device": "Infinix Note 30",
+      "fault": "battery",
+      "day": "2027-01-15",
+      "status": "booked"
+    },
+    {
+      "id": "BK-0020",
+      "customer": "Fatima Lawal",
+      "phone": "0803 555 0120",
+      "device": "Tecno Spark 10",
+      "fault": "screen",
+      "day": "2027-01-15",
+      "status": "booked"
+    },
+    {
+      "id": "BK-0021",
+      "customer": "Tobi Alade",
+      "phone": "0803 555 0121",
+      "device": "Samsung Galaxy S23",
+      "fault": "battery",
+      "day": "2027-01-15",
+      "status": "booked"
+    },
+    {
+      "id": "BK-0022",
+      "customer": "Ife Coker",
+      "phone": "0803 555 0122",
+      "device": "iPhone 11",
+      "fault": "screen",
+      "day": "2027-01-16",
+      "status": "booked"
+    },
+    {
+      "id": "BK-0023",
+      "customer": "Dayo Balogun",
+      "phone": "0803 555 0123",
+      "device": "Tecno Spark 10",
+      "fault": "battery",
+      "day": "2027-01-18",
+      "status": "booked"
+    },
+    {
+      "id": "BK-0024",
+      "customer": "Amaka Nwosu",
+      "phone": "0803 555 0124",
+      "device": "Infinix Hot 30",
+      "fault": "battery",
+      "day": "2027-01-19",
+      "status": "booked"
+    }
+  ],
+  "messages": []
+}

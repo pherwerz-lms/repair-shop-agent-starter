@@ -1,0 +1,16 @@
+[project]
+name = "repair-shop-agent"
+version = "0.1.0"
+description = "The lab for AI engineering 4: Agents and MCP. A small agent for a phone repair shop's bookings."
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic==2.24.0",
+    "mcp[cli]==2.4.0",
+    "python-dotenv==1.2.4",
+]
+
+[dependency-groups]
+dev = ["pytest==9.2.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
