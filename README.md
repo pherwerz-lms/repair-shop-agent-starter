@@ -22,3 +22,7 @@ uv run python -m evals.run       # six tasks, three runs each
 Nothing calls a real model unless you add `--live`. That needs a `.env` file: copy `.env.example`. A live run with Anthropic's API costs money. With Ollama it is free.
 
 The recorded replies were written by hand for the course. They do not come from a real model. All names, numbers and bookings are invented.
+
+## Licence
+
+The code and the invented data in this repository are under the MIT licence: see `LICENSE`. You may copy, change and publish them, as long as the notice stays.
